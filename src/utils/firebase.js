@@ -15,4 +15,4 @@ if (!firebase.apps.length) {
   firebase.initializeApp(firebaseConfig);
 }
 
-export {firebaseConfig};
+export default firebase;
