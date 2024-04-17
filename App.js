@@ -1,12 +1,13 @@
 import React from 'react';
 import {Provider} from 'react-redux';
 import store from './src/store/store';
-import CounterScreen from './src/screens/counterScreen';
+
+import MainApp from './src/app';
 
 const App = () => {
   return (
     <Provider store={store}>
-      <CounterScreen />
+      <MainApp />
     </Provider>
   );
 };
