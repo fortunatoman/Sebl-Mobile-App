@@ -11,7 +11,6 @@ import {
   ActivityIndicator,
 } from 'react-native';
 import Colors from '../../styles/theme';
-import Icon from 'react-native-vector-icons/FontAwesome';
 import {runModel} from '../../utils/yieldPrediction'; // Import your TFLite model running function
 
 const PredictionScreen = () => {
